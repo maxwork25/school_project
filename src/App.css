@@ -1,0 +1,474 @@
+/* Nvabr */
+.navbar{
+  background-color: rgb(117 21 114);
+}
+.f-text{
+  color:rgb(117 21 114) ;
+}
+/* .custom-ms{
+    margin-left: 100px;
+} */
+@media (max-width:993px) {
+    .custom-ms{
+    margin-left: auto; 
+}
+}
+/* The Home Page */
+.carousel-image {
+  height: 100vh;
+}
+.carousel-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)); 
+  z-index: 1;
+}
+.carousel-caption {
+  top: -78px;
+  z-index: 2;
+}
+
+.carousel-caption h1 {
+  font-size: 3.5rem;
+  margin-top: 10px;
+}
+
+.carousel-caption p {
+  font-size: 1.25rem;
+}
+/* Hover Effect */
+.hover-scale {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Custom Background for Cards Section */
+.custom-cards-section {
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Top Shape Divider */
+.custom-shape-divider-top {
+  position: absolute;
+  top: -30px;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  line-height: 0;
+}
+
+.custom-shape-divider-top svg {
+  display: block;
+  width: calc(150% + 1.3px);
+  height: 100px;
+}
+
+.custom-shape-divider-top .shape-fill {
+  fill: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .carousel-caption h1 {
+    font-size: 23px;
+    margin-top: -150px;
+  }
+
+  .carousel-caption p {
+    font-size: 12px;
+  }
+  .carousel-image{
+    height: fit-content !important;
+    height: 50vh !important;
+}
+}
+
+/* Facility Image Hover */
+.facility-image-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.facility-hover-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.facility-image-container:hover .facility-hover-overlay {
+  opacity: 1;
+}
+
+.facility-card img {
+  transition: transform 0.5s ease;
+}
+
+.facility-image-container:hover img {
+  transform: scale(1.1);
+}
+
+.facility-card-body {
+  background: linear-gradient(152deg, rgb(174 238 186) 0%, rgb(108 176 255) 100%); 
+  border-bottom-left-radius: 0.5rem;
+  border-bottom-right-radius: 0.5rem;
+  padding: 1rem;
+}
+.facility-card-body .card-title {
+  color: #ffffff;
+  font-size: 1.25rem;
+  margin: 0;
+}
+.notice-board {
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+  max-height: 450px;
+  min-height: 450px;
+  position: relative;
+}
+
+.notice-marquee {
+  display: inline-block;
+  animation: scroll-up 20s linear infinite;
+}
+
+.notice-board:hover .notice-marquee {
+  animation-play-state: paused;
+}
+
+/* The Disclouser */
+.disclosure-card {
+  background: linear-gradient(135deg, #fdfdfd, #f1f6fb);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 1rem;
+}
+
+.disclosure-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 123, 255, 0.1);
+}
+
+@keyframes scroll-up {
+  0% {
+    transform: translateY(100%);
+  }
+  100% {
+    transform: translateY(-100%);
+  }
+}
+
+.notice-board li {
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.notice-board li:hover {
+  color: #0d6efd;
+  cursor: pointer;
+}
+
+/* footer */
+.footer-logo{
+    max-width: 380px;
+}
+.footer-section{
+    background-image: url(./assets/images/bg1.jpg ) ;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+@media (min-width: 769px)and (max-width:1199px) {
+.footer-logo{
+    max-width: 230px;
+}
+}
+
+/* === Aim & Objective Section === */
+.aim-objective-section {
+  background: linear-gradient(135deg, #fef9ff, #f3f7fa);
+}
+
+.aim-card {
+  background: #ffffff;
+  border-left: 5px solid #751572;
+  transition: all 0.3s ease;
+}
+
+.aim-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 16px rgba(117, 21, 114, 0.1);
+}
+
+.aim-card i {
+  color: #751572;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.2rem;
+  color: #751572;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+/* Vision & Mission Section */
+.vision-mission-section {
+  background: linear-gradient(to bottom right, #f8f9fa, #eef5fc);
+}
+
+.vm-card {
+  background-color: #ffffff;
+  border-left: 5px solid #751572;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.vm-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.75rem 1.25rem rgba(117, 21, 114, 0.08);
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #751572;
+}
+
+.value-card {
+  background: #fff;
+  border-top: 4px solid #751572;
+  transition: transform 0.3s ease;
+}
+.value-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.75rem 1rem rgba(117, 21, 114, 0.1);
+}
+.text-purple {
+  color: #751572;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+/* Academic Section */
+.academics-section {
+  background: linear-gradient(135deg, #fdfbff, #f2f7ff);
+}
+
+.academic-card {
+  background: #ffffff;
+  border-left: 5px solid #751572;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.academic-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.75rem 1.25rem rgba(117, 21, 114, 0.08);
+}
+
+.section-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #751572;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.6rem;
+  }
+}
+.class-box {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border-left: 4px solid #751572;
+}
+.class-box:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0.5rem 1rem rgba(117, 21, 114, 0.1);
+}
+/* Admission Page */
+.admission-section {
+  background: linear-gradient(135deg, #f7faff, #ffffff);
+}
+
+.admission-content {
+  max-width: 800px;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #444;
+  text-align: justify;
+}
+
+.admission-step {
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  background: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.admission-step:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(117, 21, 114, 0.1);
+}
+
+.text-purple {
+  color: #751572;
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #751572;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .admission-content {
+    font-size: 0.95rem;
+  }
+}
+/* Fee Structure Section */
+.fee-structure-section {
+  background: linear-gradient(135deg, #fdfbff, #f3f6fd);
+  position: relative;
+}
+
+.fee-image-wrapper {
+  max-width: 800px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+.fee-image {
+  width: 100%;
+  height: auto;
+  transition: transform 0.4s ease;
+  user-select: none;
+  pointer-events: none;
+}
+
+.fee-image-wrapper:hover .fee-image {
+  transform: scale(1.01);
+}
+
+.section-title {
+  font-weight: 700;
+  font-size: 2.5rem;
+  color: #751572;
+}
+
+@media (max-width: 768px) {
+  .section-title {
+    font-size: 1.8rem;
+  }
+
+  .fee-image-wrapper {
+    padding: 0 1rem;
+  }
+}
+
+/* Floating Action Buttton  */
+.fade-in {
+  opacity: 1;
+  transition: opacity 0.4s ease-in;
+}
+.fade-out {
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.4s ease-out;
+}
+
+.fab-buttons.fab-open .fab-action {
+  transform: scale(1);
+  opacity: 1;
+  transition: transform 0.3s, opacity 0.3s;
+}
+.fab-buttons .fab-action {
+  transform: scale(0);
+  opacity: 0;
+  transition: transform 0.3s, opacity 0.3s;
+}
+/* Photos */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-card {
+  position: relative;
+  cursor: pointer;
+  overflow: hidden;
+  border-radius: 0.5rem;
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.05);
+}
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.55);
+  color: white;
+  width: 100%;
+  padding: 0.5rem;
+  text-align: center;
+  font-weight: 500;
+  font-size: 0.9rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-card:hover .overlay {
+  opacity: 1;
+}
+
+/* Modal Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 1rem;
+}
+
+.modal-content {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 0.5rem;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
